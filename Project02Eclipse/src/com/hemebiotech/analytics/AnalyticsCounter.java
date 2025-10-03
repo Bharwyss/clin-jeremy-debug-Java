@@ -39,16 +39,19 @@ public class AnalyticsCounter
 				System.out.println("number of pupils: " + pupilCount);
 			}
 
-			line = reader.readLine();	// get another symptom
+			line = reader.readLine();
 		}
 
-		reader.close();
+		reader.close(); // Closing the reader as an upstanding citizen
 
-		// next generate output
+		// Creating a new file with the results
 		FileWriter writer = new FileWriter ("result.out");
 		writer.write("headache: " + headacheCount + "\n");
 		writer.write("rash: " + rashCount + "\n");
 		writer.write("dialated pupils: " + pupilCount + "\n");
+
+		// Closing the reader and writer like an upstanding citizen
+		reader.close();
 		writer.close();
 	}
 
