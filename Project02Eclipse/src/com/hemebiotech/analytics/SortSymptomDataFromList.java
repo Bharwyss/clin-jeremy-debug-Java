@@ -13,7 +13,7 @@ public class SortSymptomDataFromList implements ISymptomSorter {
             // If the symptom doesn't exist in the map yet, add it as a key, and add one as value
             if(!symptomsMap.containsKey(symptom)) {
                 symptomsMap.put(symptom, 1);
-            } else {// If it already exists on the map, update the value
+            } else { // If it already exists on the map, update the value
                 int newValue = symptomsMap.get(symptom) + 1;
                 symptomsMap.put(symptom, newValue);
             }
