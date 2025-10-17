@@ -7,6 +7,9 @@ import java.util.*;
 public class SortSymptomDataFromList implements ISymptomSorter {
     @Override
     public Map<String, Integer> getMapSorted(List<String> symptomList) {
+        if (symptomList == null) {
+            return Collections.emptyMap();
+        }
         SortedMap<String, Integer> symptomsMap = new TreeMap<>();
         // For each entry of the list, update the map with the symptom name and their occurrences
         for (String symptom : symptomList) {
